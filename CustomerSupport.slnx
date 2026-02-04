@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="Backend/SupportSystem.API/SupportSystem.API.csproj" />
+  </Folder>
+  <Folder Name="/Desktop/">
+    <Project Path="Desktop/SupportSystem.Desktop/SupportSystem.Desktop.csproj" />
+  </Folder>
+</Solution>
